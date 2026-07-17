@@ -1,0 +1,6 @@
+{
+  "name": "Portale Juventus",
+  "description": "Notizie, analisi e passione bianconera. Il portale non ufficiale dedicato alla Juventus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
